@@ -1,0 +1,25 @@
+# Local inputs, tools, and generated outputs
+/work/
+/fonts/
+/build/
+/release/
+/최종판/
+/비교판/
+/.venv/
+/.codex/
+
+# Disc images and release assets
+*.iso
+*.gcm
+*.rvz
+*.ciso
+*.wia
+*.wdf
+*.gcz
+*.xdelta
+*.dtm
+*.zip
+*.7z
+
+__pycache__/
+*.py[cod]
